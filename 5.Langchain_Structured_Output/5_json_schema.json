@@ -1,0 +1,10 @@
+{
+  "title": "students",
+  "description": "This is the student schema ",
+  "type": "object",
+  "properties":{
+    "name" : "string",
+    "age": "integer"
+  },
+  "required": ["name"]
+}
